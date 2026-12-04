@@ -789,4 +789,7 @@
     <string name="keywords_kernel_manager">kernel manager, cpu frequency, gpu frequency, governor, tuning, overclock, underclock</string>
     <string name="keywords_ram_plus">ram plus, swap, zram, virtual ram, virtual memory, memory expansion</string>
     <string name="keywords_app_optimization">app optimization, odex, speed up, dexopt, launch speed, pre-compile</string>
+    <!-- Lunar date -->
+    <string name="qs_lunar_date_title">Lunar Date</string>
+    <string name="qs_lunar_date_summary">Show lunar date in QS header</string>
 </resources>

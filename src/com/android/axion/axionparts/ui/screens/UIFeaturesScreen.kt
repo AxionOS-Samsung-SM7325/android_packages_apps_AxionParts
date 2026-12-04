@@ -209,6 +209,19 @@ fun QuickSettingsContent(modifier: Modifier = Modifier) {
             }
         }
 
+        Spacer(modifier = Modifier.height(16.dp))
+
+        PreferenceGroup(title = stringResource(R.string.qs_lunar_date_title)) {
+            item {
+                SystemSettingSwitch(
+                    settingKey = "qs_header_lunar_date",
+                    title = stringResource(R.string.qs_lunar_date_title),
+                    summary = stringResource(R.string.qs_lunar_date_summary),
+                    defaultValue = false,
+                )
+            }
+        }
+
         Spacer(modifier = Modifier.height(32.dp))
     }
 }
