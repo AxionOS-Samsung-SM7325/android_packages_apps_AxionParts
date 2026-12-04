@@ -792,4 +792,9 @@
     <!-- Lunar date -->
     <string name="qs_lunar_date_title">Lunar Date</string>
     <string name="qs_lunar_date_summary">Show lunar date in QS header</string>
+    <string name="qs_data_usage_title">QS data usage</string>
+    <string name="qs_data_usage_summary">Show daily or weekly data usage below QS date</string>
+    <string name="qs_header_weather_title">QS header weather</string>
+    <string name="qs_header_weather_summary">Show OmniJaws weather info below QS date</string>
+    <string name="keywords_qs_header">quick settings, qs header, lunar date, weather, data usage, omnijaws</string>
 </resources>

@@ -167,6 +167,18 @@ private fun UIFeaturesMainContent(
             )
         }
 
+        Spacer(modifier = Modifier.height(12.dp))
+
+        FeatureCard(
+            title = stringResource(R.string.quick_settings),
+            subtitle = stringResource(R.string.quick_settings_description),
+            icon = Icons.Filled.Tune,
+            onClick = onNavigateToQuickSettings,
+            illustrationColor = MaterialTheme.colorScheme.primaryContainer,
+            iconTint = MaterialTheme.colorScheme.onPrimaryContainer,
+            modifier = Modifier.fillMaxWidth(),
+        )
+
         Spacer(modifier = Modifier.height(32.dp))
     }
 }
@@ -218,6 +230,22 @@ fun QuickSettingsContent(modifier: Modifier = Modifier) {
                     title = stringResource(R.string.qs_lunar_date_title),
                     summary = stringResource(R.string.qs_lunar_date_summary),
                     defaultValue = false,
+                )
+            }
+            item {
+                SystemSettingSwitch(
+                    settingKey = "qs_show_data_usage",
+                    title = stringResource(R.string.qs_data_usage_title),
+                    summary = stringResource(R.string.qs_data_usage_summary),
+                    defaultValue = false,
+                )
+            }
+            item {
+                SystemSettingSwitch(
+                    settingKey = "qs_header_weather",
+                    title = stringResource(R.string.qs_header_weather_title),
+                    summary = stringResource(R.string.qs_header_weather_summary),
+                    defaultValue = true,
                 )
             }
         }

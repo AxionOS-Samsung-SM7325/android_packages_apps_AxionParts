@@ -66,6 +66,13 @@ object FeatureRegistry {
             action = "com.android.axion.axionparts.action.UI_FEATURES"
         ),
         PartFeature(
+            key = "qs_header_features",
+            titleRes = R.string.quick_settings,
+            summaryRes = R.string.quick_settings_description,
+            keywordsRes = R.string.keywords_qs_header,
+            action = "com.android.axion.axionparts.action.UI_FEATURES"
+        ),
+        PartFeature(
             key = "sound_settings",
             titleRes = R.string.sound,
             summaryRes = R.string.sound_subtitle,

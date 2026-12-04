@@ -719,4 +719,9 @@
     <!-- Lunar date -->
     <string name="qs_lunar_date_title">Ngày Âm lịch</string>
     <string name="qs_lunar_date_summary">Hiển thị ngày âm lịch trên thanh tiêu đề QS</string>
+    <string name="qs_data_usage_title">Dữ liệu sử dụng trên QS</string>
+    <string name="qs_data_usage_summary">Hiển thị dung lượng mạng đã dùng trong ngày/tuần dưới ngày tháng QS</string>
+    <string name="qs_header_weather_title">Thời tiết trên QS Header</string>
+    <string name="qs_header_weather_summary">Hiển thị thông tin thời tiết OmniJaws dưới ngày tháng QS</string>
+    <string name="keywords_qs_header">cài đặt nhanh, qs header, âm lịch, ngày âm, thời tiết, dữ liệu sử dụng, omnijaws</string>
 </resources>
