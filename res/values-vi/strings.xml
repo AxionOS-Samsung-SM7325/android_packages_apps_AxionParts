@@ -716,7 +716,8 @@
     <string name="keywords_kernel_manager">trình quản lý kernel, xung nhịp cpu, xung nhịp gpu, governor, tinh chỉnh, ép xung, hạ xung</string>
     <string name="keywords_ram_plus">ram plus, swap, zram, ram ảo, bộ nhớ ảo, mở rộng bộ nhớ</string>
     <string name="keywords_app_optimization">tối ưu hóa ứng dụng, odex, tăng tốc, dexopt, tốc độ mở, biên dịch trước</string>
-    <!-- Lunar date -->
+    <!-- QS Header -->
+    <string name="qs_header_title">Thanh tiêu đề QS</string>
     <string name="qs_lunar_date_title">Ngày Âm lịch</string>
     <string name="qs_lunar_date_summary">Hiển thị ngày âm lịch trên thanh tiêu đề QS</string>
     <string name="qs_data_usage_title">Dữ liệu sử dụng trên QS</string>

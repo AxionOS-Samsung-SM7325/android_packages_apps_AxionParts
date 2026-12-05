@@ -191,39 +191,7 @@ fun QuickSettingsContent(modifier: Modifier = Modifier) {
     ) {
         Spacer(modifier = Modifier.height(8.dp))
 
-        PreferenceGroup(title = stringResource(R.string.brightness_slider)) {
-            item {
-                SecureListPreference(
-                    key = "qs_brightness_slider_enabled",
-                    title = stringResource(R.string.brightness_slider),
-                    summary = stringResource(R.string.brightness_slider_summary),
-                    options =
-                        listOf(
-                            "0" to stringResource(R.string.brightness_hidden),
-                            "1" to stringResource(R.string.brightness_show_expanded),
-                            "2" to stringResource(R.string.brightness_always_visible),
-                        ),
-                    defaultValue = "2",
-                )
-            }
-            item {
-                SecureListPreference(
-                    key = "qs_brightness_slider_top",
-                    title = stringResource(R.string.brightness_slider_position),
-                    summary = stringResource(R.string.brightness_slider_position_summary),
-                    options =
-                        listOf(
-                            "0" to stringResource(R.string.position_bottom),
-                            "1" to stringResource(R.string.position_top),
-                        ),
-                    defaultValue = "0",
-                )
-            }
-        }
-
-        Spacer(modifier = Modifier.height(16.dp))
-
-        PreferenceGroup(title = stringResource(R.string.qs_lunar_date_title)) {
+        PreferenceGroup(title = stringResource(R.string.qs_header_title)) {
             item {
                 SystemSettingSwitch(
                     settingKey = "qs_header_lunar_date",
